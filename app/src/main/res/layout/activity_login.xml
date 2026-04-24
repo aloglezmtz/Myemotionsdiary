@@ -1,0 +1,49 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/pastel_rosa">
+
+    <!-- GATO DE BIENVENIDA -->
+    <ImageView
+        android:src="@drawable/gato"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/edtUsuario"
+        android:hint="Usuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/pastel_azul"
+        android:padding="10dp"/>
+
+    <EditText
+        android:id="@+id/edtPassword"
+        android:hint="Contraseña"
+        android:inputType="textPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/pastel_azul"
+        android:padding="10dp"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnIngresar"
+        android:text="Ingresar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/pastel_verde"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnRegistrar"
+        android:text="Registrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/pastel_naranja"
+        android:layout_marginTop="10dp"/>
+</LinearLayout>

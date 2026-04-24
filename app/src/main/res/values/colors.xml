@@ -1,0 +1,9 @@
+<resources>
+    <color name="pastel_rosa">#FCE4EC</color>
+    <color name="pastel_azul">#E1F5FE</color>
+    <color name="pastel_verde">#E8F5E9</color>
+    <color name="pastel_amarillo">#FFF9C4</color>
+    <color name="pastel_naranja">#FFE0B2</color>
+    <color name="negro">#212121</color>
+    <color name="blanco">#FFFFFF</color>
+</resources>
